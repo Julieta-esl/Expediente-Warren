@@ -1,0 +1,290 @@
+html{
+    background-color: rgb(119, 8, 8);
+    }
+p{
+    color:rgb(0, 0, 0);
+    font-size: 12px; /*tamaño letras*/
+    font-weight: bold; /*letras en negrita*/
+    font-style: UnifrakturMaguntia; /*cambiar el tipo de letra*/
+    text-align: center; /*justificado, todo centrado*/
+    text-decoration: underline;/*es para poner lineas*/
+    line-height: 3; /*interlineado*/
+    letter-spacing: 10px; /*espacio entre letras*/
+}
+h1{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    -webkit-text-stroke: 1px black
+}
+h2{
+    color: aliceblue;
+    text-align: center;
+    -webkit-text-stroke: 1px black
+}
+h3{
+    color: rgb(165, 154, 154);
+}
+h4{
+    font-size: 18px;
+    text-align:justify;
+    line-height: 2;
+    padding: 20px;
+}
+.gridcaja0{/*grid para miniexplicaciones*/
+    background-color: brown;
+    background-position: center;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 30px;
+    width: 400px;
+    height: 90px;
+   display: grid;
+   grid-template-columns: max-content;
+  margin-top: 10px;
+   margin-bottom: 10px;
+   margin-left: 400px;
+   margin-right: 40px;
+   grid-template-columns: 400px 200px 300px;
+   grid-template-rows: 100px 10%
+}
+.gridcaja{
+    background-color: brown;
+    background-position: center;
+    border-radius: 10px;
+    margin: 60px;
+    padding: 30px;
+    width: 200px;
+    height: 80px;
+    display: grid;
+   grid-template-columns: max-content;
+   margin-top: 10px;
+   margin-bottom: 10px;
+   margin-left: 800px;
+   margin-right: 40px;
+   grid-template-columns: 400px 200px 300px;
+   grid-template-rows: 100px 10%
+}
+.caja2{/*esta es la caja de cada explicación*/
+    color:rgb(0, 0, 0);
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+    margin-left: 8vh;
+    margin-right: 8vh;
+    background-color: rgba(206, 197, 198, 0.582);
+    box-shadow: rgba(255, 255, 255, 0.425);
+    transition: all 0.3s ease;
+    }
+.caja2:hover{
+    transform: translateY(-20px);
+    box-shadow: 0px 8px 20px rgb(139, 139, 139);
+}
+.caja3{/*caja para mini explicaciones*/
+   background-color: brown;
+   margin-top: 2vh;
+   margin-bottom: 2vh;
+   margin-left: 8vh;
+   margin-right: 8vh;
+}
+.seccion1{
+    display: flex;
+    border: 2px solid rgb(212, 212, 209);
+    background: rgba(0, 0, 0, 0.897);
+    width: 20%;
+    margin: auto;
+    flex-direction: column-reverse;
+    height: 60%;
+    flex-wrap:wrap;
+    justify-content:center;
+    height: 60vh;
+    gap: 10px;
+}
+.cajita1{
+    order: 4;
+}
+.cajita2{
+    order: 3;
+}
+.cajita3{
+    order: 2;
+}
+.cajita4{
+    order: 1;
+}
+.imagen{
+    margin-left: 450px;
+    z-index: 10;
+    width: 305px;
+    height: 381px;
+    background-position: center;
+    background-size: contain;
+    background-image: url(https://play-lh.googleusercontent.com/LHTWIbfulqaKpErJj95mEUJflRDdFN9Pblsah_LdN2RHqA_iF1YAOiy81aIrln1onjbD);
+}
+a{
+    text-align: center;
+    width: auto;
+}
+.imagen2{
+    margin-left: 450px;
+    background-image: url(https://pics.filmaffinity.com/the_conjuring_2_the_enfield_poltergeist-489921396-large.jpg) ;
+    width: 305px;
+    height: 381px;
+    background-position: center;
+    background-size: contain;
+}
+.imagen3{
+    margin-left: 450px;
+    background-image: url(https://www.commonsensemedia.org/sites/default/files/styles/ratio_2_3_large/public/product-images/csm-movie/the-conjuring-devil-made-me-new-poster.jpeg);
+    width: 305px;
+    height: 381px;
+    background-position: center;
+    background-size: contain;
+}
+.imagen4{
+    margin-left: 450px;
+    background-image: url(https://i0.wp.com/tomatazos.buscafs.com/2025/06/El-conjuro-4-Poster.jpeg?fit=1638,2048&quality=75&strip=all);
+    width: 305px;
+    height: 381px;
+    background-position:center;
+    background-size: contain;
+}
+.imagen5{
+    margin-left: 450px;
+    background-image: url(https://shoptrends.com/pub/media/catalog/product/f/r/fr18246sil22x34-1.jpg);
+    width: 250px;
+    height: 381px;
+    background-position: center;
+    background-size: contain;
+}
+.imagen6{
+    margin-left: 450px;
+    background-image: url(https://diariodevenusville.com/wp-content/uploads/2017/10/ANNABELLE-CREATION-poster-1.jpg);
+    width: 250px;
+    height: 375px;
+    background-position: center;
+    background-size: contain;
+}
+.imagen7{
+    margin-left: 450px;
+    background-image: url(https://mir-s3-cdn-cf.behance.net/project_modules/disp_webp/cea3df81546231.5d0285f8ef4f2.jpg);
+    width: 250px;
+    height: 375px;
+    background-position: center;
+    background-size: contain;
+}
+.imagen8{
+    margin-left: 450px;
+    background-image: url(https://es.web.img2.acsta.net/pictures/18/08/14/15/35/4396669.jpg);
+    width: 250px;
+    height: 381px;
+    background-position: center;
+    background-size: contain;
+}
+.imagen9{
+    margin-left: 450px;
+    background-image: url(https://www.albacinema.com.gt/public/uploads/cartelera/la_monja_2.jpg);
+    width: 250px;
+    height: 381px;
+    background-position: center;
+    background-size: contain;
+}
+.imagen10{
+    margin-left: 450px;
+    background-image: url(https://play-lh.googleusercontent.com/4KG-LDhAN1MRQnUznE0Ll_aRtT27ki4SndfEf6J6dH7SRjFzxtYg8lPUVxMYUBRA_3IeRy8pg6nUidgvdw);
+    width: 250px;
+    height: 381px;
+    background-position: center;
+    background-size: contain;
+}
+.form{
+    margin-left: 150px;
+    margin-right: 500px;
+    margin-top: 40px;
+    margin-bottom: 10px;
+   }
+.barralat{
+    position: fixed;
+    top: 300px;
+    left: 0px;
+    height: 200px;
+    width: 50px;
+    background-color: rgb(0, 0, 0);
+    margin-left: 0px;
+    border-radius: 10px;
+    }
+.fotocasa{
+    background-image: url(https://thumbs.dreamstime.com/b/house-vector-icon-black-white-home-illustration-solid-linear-house-icon-mobile-applications-eps-93005323.jpg);
+    height: 50px;
+    width: 50px;
+    background-position: center;
+    background-size: contain;
+    margin-top: 10px;
+}
+.fotolapiz{
+    background-image: url(https://static.vecteezy.com/system/resources/previews/025/145/694/original/check-in-icon-design-vector.jpg);
+    height: 50px;
+    width: 50px;
+    background-position: center;
+    background-size: contain;
+    margin-top: 60px;
+}
+.cajaNoche{
+    background-color: black;
+    color: white;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+    margin-left: 8vh;
+    margin-right: 8vh;
+    box-shadow: rgba(255, 255, 255, 0.425);
+    transition: all 0.3s ease;
+}
+.cajaNoche:hover{
+    transform: translateY(-20px);
+    box-shadow: 0px 8px 20px rgb(139, 139, 139);
+}
+.fondoNoche{
+    background-color: rgb(104, 7, 7);
+}
+.fondoDia{
+    background-color: rgb(119, 8, 8);
+    
+}
+.cajaDia{
+    margin-top: 5vh;
+    color: rgb(0, 0, 0);
+    margin-bottom: 5vh;
+    margin-left: 8vh;
+    margin-right: 8vh;
+    background-color: rgba(206, 197, 198, 0.582);
+    box-shadow: rgba(255, 255, 255, 0.425);
+    transition: all 0.3s ease;
+}
+.cajaDia:hover{
+    transform: translateY(-20px);
+    box-shadow: 0px 8px 20px rgb(139, 139, 139);
+}
+.cajaFotos{
+    background-image: url(fondo-grunge-rojo_1048-9745.avif);
+    /*background-color: aliceblue;*/
+    margin-left: 445px;
+    width: 310px;
+    height: 350px;
+    background-position: center;
+    background-size: contain;
+    z-index: 0px;
+}
+.cajaFotos{
+    margin-left: 450px;
+    width: 305px;
+    height: 381px;
+    background-position: center;
+    background-size: contain;
+    z-index: 10px;
+    image-rendering: url(https://play-lh.googleusercontent.com/LHTWIbfulqaKpErJj95mEUJflRDdFN9Pblsah_LdN2RHqA_iF1YAOiy81aIrln1onjbD);
+}
+/*.fondito{
+    margin-left: 450px;
+    width: 305px;
+    height: 381px;
+    background-position: center;
+    background-size: contain;
+}*/
